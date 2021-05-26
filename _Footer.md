@@ -1,5 +1,7 @@
 ### Table of Contents
 <!-- [[Link Text|WikiPage]] -->
+- Introduction
+  - [[Home|Home]]
 - Server
   - [[Prerequisites - Server|Prerequisites, Server]]
 - Client
