@@ -12,6 +12,8 @@
       - `File` - `contains` - `com.github.agents.reenignearcher.retroarcher`
     - Arguments
       - Playback Start
-	    - `--launch --user {user} --device {device} --platform {platform} --product {product} --player {player} --ip_address {ip_address} --file {file}`
+        ```
+        --launch --user {user} --device {device} --platform {platform} --product {product} --player {player} --ip_address {ip_address} --file {file}
+        ```
 - Notes
   - In the future I will try to automate this with tautulli python api (Issue #48).
