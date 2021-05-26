@@ -1,0 +1,38 @@
+### Prerequisites for server:
+- [Tautulli](https://tautulli.com/)
+- Windows
+  - One of these 3:
+    - [GeForce Experience](https://www.nvidia.com/en-us/geforce/geforce-experience/)
+      - Benefits:
+        - More development resources
+      - Cons:
+        - Not open source
+        - Only certain Nvidia GPUs supported
+        - Need to physically be at the server for first app connection
+    - [Open-stream](https://open-stream.net/) (not tested yet)
+      - Benefits:
+        - More GPU's supported than GeForce
+        - CPU encoding instead of GPU encoding possible
+        - Somewhat easy to configure
+      - Cons
+        - Need to physically be at the server for first app connection
+    - [Sunshine](https://github.com/loki-47-6F-64/sunshine/releases) (not tested yet)
+      - Benefits:
+        - Pair through URL
+        - Multi-platform support
+      - Cons:
+        - Only supports CPU encoding
+        - Difficult to configure
+- Linux (coming soon)
+  - [Sunshine](https://github.com/loki-47-6F-64/sunshine/releases)
+    - Benefits:
+      - Pair through URL
+      - Multi-platform support
+    - Cons:
+      - Only supports CPU encoding
+      - Difficult to configure
+- Mac
+  - Not available yet. Open-Stream claims they will support Windows, Linux and Mac, but currently only a release for Windows is available. Their project is open source. If you have the skills maybe you can help them get this working on Mac.
+- Optional (depending on what games you want to play and how)
+  - [RetroArch](https://www.retroarch.com/)
+  - [RPCS3](https://rpcs3.net/) - coming soon
