@@ -31,4 +31,4 @@ Read the entire [README](README.md) and Wiki before running any scripts! Also re
     - RPCS3
       - [[Configure RPCS3|Configure RPCS3]]
 - Other
- - [[Usage Considerations|Usage Considerations]]
+  - [[Usage Considerations|Usage Considerations]]
