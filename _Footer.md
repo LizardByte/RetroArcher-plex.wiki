@@ -10,9 +10,9 @@
 - Server Setup
   - [[Installation|Installation]]
   - [[Configure Tautulli|Configure Tautulli]]
-  - [[Configure Game Library|Configure Game Library]]
   - [[Configure Game Streaming|Configure Game Streaming]]
   - [[Configure RetroArcher|Configure RetroArcher]]
+  - [[Configure Game Library|Configure Game Library]]
   - [[Scanning Games and Roms|Scanning Games and Roms]]
 - Client Setup
   - [[Configure Clients|Configure Clients]]
