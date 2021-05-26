@@ -21,7 +21,7 @@
 	  - Video file name is not important
 	  - There can be multiple videos in this directory. The script will choose a random one if multiple are found.
 	- **Note**: No videos are currently provided with the plugin. There is a [repository](https://github.com/RetroArcher/RetroArcher.start-videos) dedicated to creating and generating these videos, but need help with theme music and artwork creation.
-4. Install newest version of python
+4. Ensure python is installed (3.8 or newer)
     - Windows (correct the directory as required)
       ```batch
       cd /d <plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Code\retroarcher
