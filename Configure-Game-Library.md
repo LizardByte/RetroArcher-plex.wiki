@@ -1,4 +1,4 @@
-### Create Plex library
+### Configure Game Library
 - General
   - Library Type: Movies
   - Name: RetroArcher (or whatever you want)
