@@ -1,0 +1,19 @@
+### Create Plex library
+- General
+  - Library Type: Movies
+  - Name: RetroArcher (or whatever you want)
+  - Language: English (no other languages tested and probably won't work yet)
+- Add folder
+  - Single library (preferred):
+    - `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.reenignearcher.retroarcher\media`
+  - Library per platform:
+    - `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.reenignearcher.retroarcher\media\<platform name>`
+- Advanced
+  - Scanner: Plex Movie Scanner
+  - Agent: RetroArcher
+  - Visibility: Exclude from home screen (recommended option as games will be shown as movies)
+  - Enable Cinema Trailer (disabled)
+  - Enable video preview thumbnails (disabled)
+  - Collections: Disabled
+- Notes
+  - In the future I will try to automate this with python-plexapi.
