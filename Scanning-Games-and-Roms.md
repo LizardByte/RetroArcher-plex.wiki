@@ -1,0 +1,38 @@
+### Scanning games
+1. Note that valid games/roms found will have a short video generated.
+    - This video will be placed inside the `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.reenignearcher.retroarcher` directory.
+    - If your start videos are 1080p and 20 seconds in length, they will take approximately 5-6GB per 1000 files.
+      - The length of the video can be adjusted in the plug-in settings within Plex. 20 seconds is enough in my testing for Android clients. For Windows clients a longer amount may be desired.
+2. Note that Plex will start collecting meta-data once the videos are added. The metadata collected can take up a lot of space. Most users will have large rom collections, much larger than a standard movie library. Therefore consider that the metadata folder will grow tremendously. I am recommending a separate large SSD for your Plex Data folder only.
+3. Place start videos in `<plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Resources\StartVideos`
+    - Games
+      - Can contain game specific start videos
+	  - There should be a folder named the same as the platform name (Nintendo 64 for example)
+	  - Video file name must be the same as the rom name except the extension.
+	  - Only a single file is allowed for the game specific start video.
+    - Platforms
+      - If no game specific start video is found the script will look for platform specific start videos
+	  - There should be a folder named the same as the platform name (Nintendo 64 for example)
+	  - Video file name is not important
+	  - There can be multiple platform specific videos for each platform. The script will choose a random one if multiple are found.
+    - Main
+      - If no game specific or platform start video is found the script will look for generic start videos
+	  - No folders are required in this directory
+	  - Video file name is not important
+	  - There can be multiple videos in this directory. The script will choose a random one if multiple are found.
+	- **Note**: No videos are currently provided with the plugin. There is a [repository](https://github.com/RetroArcher/RetroArcher.start-videos) dedicated to creating and generating these videos, but need help with theme music and artwork creation.
+4. Install newest version of python
+    - Windows (correct the directory as required)
+      ```batch
+      cd /d <plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Code\retroarcher
+      py -3 retroarcher.py -scan
+      ```
+	  - run this as a scheduled task if you wish or run manually when you add/remove games/roms
+    - Linux (correct the directory as required)
+      ```bash
+      sudo apt update
+      sudo apt install ffmpeg
+      cd <plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Code\retroarcher
+      python3 retroarcher.py -scan
+      ```
+	  - set this up as a cron job if you wish or run manually when you add/remove roms
