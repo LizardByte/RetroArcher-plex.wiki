@@ -9,7 +9,7 @@
     - LAUNCHER|Moonlight App ID (`1` unless using GeForce Experience) - (this setting will be removed in the future, but is needed for now - Issue #47)
     - LAUNCHER|Moonlight App Name (`Desktop` unless using GeForce Experience) - (this setting will be removed in the future, but is needed for now - Issue #47)
     - GAMESTREAM|GENERAL|White listed users (not working yet)
-    - PLEX|Server token
+    - PLEX|Server token ([Finding an authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/))
     - APPLICATION|DIRECTORY|RetroArch (the directory where your retroarch config, cores, etc. exist)
     - Ignore last 3 settings entirely (these are from the broken youtube service for extras  - Issue #14)
 5. Click Save
