@@ -25,7 +25,7 @@
     - Windows (correct the directory as required)
       ```batch
       cd /d <plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Code\retroarcher
-      py -3 retroarcher.py -scan
+      py -3 retroarcher.py --scan
       ```
 	  - run this as a scheduled task if you wish or run manually when you add/remove games/roms
     - Linux (correct the directory as required)
@@ -33,6 +33,6 @@
       sudo apt update
       sudo apt install ffmpeg
       cd <plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Code\retroarcher
-      python3 retroarcher.py -scan
+      python3 retroarcher.py --scan
       ```
 	  - set this up as a cron job if you wish or run manually when you add/remove roms
