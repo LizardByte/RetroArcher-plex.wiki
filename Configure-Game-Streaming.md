@@ -4,7 +4,7 @@
     - Log-in
     - Under Settings/Shield enable GAMESTREAM (note: a monitor must be connected to the Nvidia GPU)
     - Click "Add"
-    - Browse to C:\windows\system32\mstsc.exe
+    - Browse to and select C:\windows\system32\mstsc.exe
       - [Reference](https://github.com/moonlight-stream/moonlight-docs/wiki/Setup-Guide#using-moonlight-to-stream-your-entire-desktop)
     - Click "Edit" and rename to "RetroArcher"
     - Change the BoxArt if you wish (https://github.com/ReenigneArcher/RetroArcher.database/blob/main/Posters/3-4/RetroArcher/RetroArcher.png).
