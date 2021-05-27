@@ -11,7 +11,7 @@
     - Open Moonlight on a client app
     - Long press okay on your server name and select `View Details`, make a note of the `Name` and `UUID`, select `OK`
     - Select the server and enter the pairing code on your server
-    - Long press ok on the app you created in Step 3-6 and select `View Details`, make a note of the `Name` and `ID`, select `OK`
+    - Long press ok on the app you created using `mstsc.exe` and select `View Details`, make a note of the `Name` and `ID`, select `OK`
 
 ### Considerations
 - If you have multiple monitors, it would be best to set them to duplicate.
