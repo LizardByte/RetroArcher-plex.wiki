@@ -35,4 +35,4 @@
   - Not available yet. Open-Stream claims they will support Windows, Linux and Mac, but currently only a release for Windows is available. Their project is open source. If you have the skills maybe you can help them get this working on Mac.
 - Optional (depending on what games you want to play and how)
   - [RetroArch](https://www.retroarch.com/)
-  - [RPCS3](https://rpcs3.net/) - coming soon
+  - [RPCS3](https://rpcs3.net/)
