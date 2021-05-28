@@ -12,7 +12,7 @@
   - [[Configure Game Streaming|Configure Game Streaming]]
   - [[Configure RetroArcher|Configure RetroArcher]]
   - [[Configure Game Library|Configure Game Library]]
-  - [[Rom Folder Structure|Rom Folder Structure]]
+  - [[Rom Folder Structure|Platform Names]]
   - [[Scanning Games and Roms|Scanning Games and Roms]]
 - Client Setup
   - [[Configure Clients|Configure Clients]]
