@@ -2,7 +2,7 @@
 1. Note that valid games/roms found will have a short video generated.
     - This video will be placed inside the `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.reenignearcher.retroarcher` directory.
     - If your start videos are 1080p and 20 seconds in length, they will take approximately 5-6GB per 1000 files.
-      - The length of the video can be adjusted in the plug-in settings within Plex. 20 seconds is enough in my testing for Android clients. For Windows clients a longer amount may be desired.
+      - The length of the video can be adjusted in the plug-in settings within Plex. 20 seconds is enough in my testing for Android clients. If your setup includes Windows clients a longer amount may be desired based on my experience with this Moonlight-qt [issue](https://github.com/moonlight-stream/moonlight-qt/issues/522).
 2. Note that Plex will start collecting meta-data once the videos are added. The metadata collected can take up a lot of space. Most users will have large rom collections, much larger than a standard movie library. Therefore consider that the metadata folder will grow tremendously. I am recommending a separate large SSD for your Plex Data folder only.
 3. Place start videos in `<plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Resources\StartVideos`
     - Games
@@ -21,14 +21,17 @@
 	  - Video file name is not important
 	  - There can be multiple videos in this directory. The script will choose a random one if multiple are found.
 	- **Note**: No videos are currently provided with the plugin. There is a [repository](https://github.com/RetroArcher/RetroArcher.start-videos) dedicated to creating and generating these videos, but need help with theme music and artwork creation.
-4. Ensure python is installed (3.8 or newer)
-    - Windows (correct the directory as required)
+4. Verify that your rom directory is set in the Plex agent settings.
+    - Roms need to be contained within system folders inside the directory you specified.
+    - The folder naming convention is forgiving, allowing you to use your folder structure from RetroPie, Batocera, Recalbox, LaunchBox. If a folder isn't being scanned, contact us and let us know.
+5. Ensure python is installed (3.8 or newer)
+    - Windows CMD (correct the directory as required)
       ```batch
       cd /d <plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Code\retroarcher
       py -3 retroarcher.py --scan
       ```
 	  - run this as a scheduled task if you wish or run manually when you add/remove games/roms
-    - Linux (correct the directory as required)
+    - Linux Terminal (correct the directory as required)
       ```bash
       sudo apt update
       sudo apt install ffmpeg
