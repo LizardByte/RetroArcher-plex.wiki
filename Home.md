@@ -3,4 +3,4 @@ RetroArcher is a gaming plug-in for [Plex Media Server](https://www.plex.tv)! Th
 
 
 ### Important!
-Read the entire [README](README.md) and Wiki before running any scripts! Also read the [LICENSE](LICENSE)!
+Read the entire Wiki before running any scripts! Also read the [LICENSE](LICENSE)!
