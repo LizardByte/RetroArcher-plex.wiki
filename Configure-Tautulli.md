@@ -9,7 +9,7 @@
     - Triggers
       - Playback Start
     - Conditions
-      - `File` - `contains` - `com.github.agents.reenignearcher.retroarcher`
+      - `File` - `contains` - `com.github.agents.retroarcher.retroarcher`
     - Arguments
       - Playback Start
         ```
