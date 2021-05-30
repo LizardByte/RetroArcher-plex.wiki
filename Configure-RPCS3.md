@@ -23,5 +23,10 @@ The majority of information required for using RPCS3 can be found on their websi
 ### Game Folder Structure
 Game folders need to be named according to the RPCS3 quick start guide. That is they need to be named like `Your game name here + region ID`. Do NOT install the games as they describe in their guide.
 
+### Exiting a Game
+While in Moonlight, hold `start` for 2 seconds. This will enable mouse emulation mode. Now press the button that acts as your left mouse button (Xbox One = A) twice. Move the mouse to the `X` and press the left mouse button again to close RPCS3.
+
+If you know of a better way to exit a game using a gamepad combo, please let our team know.
+
 ### Additional Notes
 Only BluRay games have been tested with RetroArcher so far. Likely additional changes need to occur for PSN games.
