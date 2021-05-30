@@ -1,5 +1,5 @@
 * Supported client devices
-  * Android 10 and below (includes Amazon Fire)
+  * Android (includes Amazon Fire)
     * Devices that support wireless debugging
     * Rooter devices
   * Windows clients
@@ -12,14 +12,8 @@
 
 
 ***
-* Support coming soon for these client devices
-  * Android 11+
-    * Devices that support wireless debugging
-    * Rooter devices
-  * Xbox One/Series
-
-***
 * Hoping to support these clients in the future
+  * Xbox One/Series
   * Linux
   * Mac
   * iOS
