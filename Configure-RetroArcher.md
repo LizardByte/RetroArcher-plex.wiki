@@ -12,6 +12,7 @@
     - PLEX|Server token
       - [Finding an authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
     - APPLICATION|DIRECTORY|RetroArch (the directory where your retroarch config, cores, etc. exist)
+    - APPLICATION|DIRECTORY|RPCS3 (the directory where you installed RPCS3)
     - Ignore last 3 settings entirely (these are from the broken youtube service for extras  - Issue #14)
 5. Click Save
 6. Disable `Local Media Assets (Movies)`
