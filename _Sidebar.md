@@ -18,7 +18,8 @@
   - [[Configure Clients|Configure Clients]]
 - Usage Guides
   - RetroArcher
-    - [[Metadata|Metadata]]
+    - [[Metadata (IGDB)|Metadata (IGDB)]]
+    - [[Metadata (Local)|Metadata (Local)]]
   - Emulators
     - RetroArch
       - [[Configure RetroArch|Configure RetroArch]]
