@@ -8,6 +8,7 @@
   - [[Supported Clients|Supported Clients]]
 - Server Setup
   - [[Installation|Installation]]
+  - [[Installing Python|Installing Python]]
   - [[Configure Tautulli|Configure Tautulli]]
   - [[Configure Game Streaming|Configure Game Streaming]]
   - [[Configure RetroArcher|Configure RetroArcher]]
