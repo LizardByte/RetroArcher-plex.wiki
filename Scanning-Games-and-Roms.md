@@ -20,7 +20,7 @@
 	  - No folders are required in this directory
 	  - Video file name is not important
 	  - There can be multiple videos in this directory. The script will choose a random one if multiple are found.
-	- **Note**: No videos are currently provided with the plugin. There is a [repository](https://github.com/RetroArcher/RetroArcher.start-videos) dedicated to creating and generating these videos, but need help with theme music and artwork creation.
+	- **Note**: Only one video is currently provided with the plugin. There is a [repository](https://github.com/RetroArcher/RetroArcher.start-videos) dedicated to creating and generating these videos, but need help with theme music and artwork creation.
 4. Verify that your rom directory is set in the Plex agent settings.
     - Roms need to be contained within system folders inside the directory you specified.
     - The folder naming convention is forgiving, allowing you to use your folder structure from RetroPie, Batocera, Recalbox, LaunchBox. If a folder isn't being scanned, contact us and let us know.
