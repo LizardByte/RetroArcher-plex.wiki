@@ -7,6 +7,6 @@ Have a question not answered here? Try contacting us!
 [Facebook Group](https://www.facebook.com/groups/retroracher) 
 
 ## Donate
-[![Patreon](https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Patreon.png)](https://www.patreon.com/ReenigneArcher) 
+[![Patreon](https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Patreon.png)](https://www.patreon.com/RetroArcher) 
 [![Github Sponsors](https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Github.png)](https://github.com/sponsors/ReenigneArcher) 
 [![PayPal](https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/PayPal.png)](https://paypal.me/ReenigneArcher) 
