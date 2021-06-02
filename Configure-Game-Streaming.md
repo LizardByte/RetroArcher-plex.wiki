@@ -12,7 +12,7 @@
 
 ### Considerations
 - If you have multiple monitors, it would be best to set them to duplicate.
-- Using a fake monitor dongle may be beneficial if you don't have actual an actual monitor attached to your server.
+- If you have a headless server you will need a dummy monitor dongle.
 - Game streaming sessions cannot be established if the workstation is locked or connected to a Remote Desktop session.
   - If you connect through RDP to manage your server. The following batch script will assist with disconnecting the session without locking the work station. It needs to be executed from the remote machine with administrative rights.
 ```batch
