@@ -9,6 +9,8 @@ renaming and moving it to the correct directory each time.
 After successfully installing WebTools please login and select the
 "Unsupported Appstore" Module. There you can add the url manually.
 
+⚠️ This is currently broken... I think because UAS only accepts "master" repository as the as the repo name. I have forked UAS and will test manually adding this to the repository... for now you need to do a manual installation.
+
 ## Manual Installation:
 Not recommended, but possible if you know what you are doing.
 
