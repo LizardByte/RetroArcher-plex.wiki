@@ -1,10 +1,13 @@
 ### Scanning games
-1. Note that valid games/roms found will have a short video generated.
-    - This video will be placed inside the `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.retroarcher.retroarcher` directory.
-    - If your start videos are 1080p and 20 seconds in length, they will take approximately 5-6GB per 1000 files.
-      - The length of the video can be adjusted in the plug-in settings within Plex. 20 seconds is enough in my testing for Android clients. If your setup includes Windows clients a longer amount may be desired based on my experience with this Moonlight-qt [issue](https://github.com/moonlight-stream/moonlight-qt/issues/522).
-2. Note that Plex will start collecting meta-data once the videos are added. The metadata collected can take up a lot of space. Most users will have large rom collections, much larger than a standard movie library. Therefore consider that the metadata folder will grow tremendously. I am recommending a separate large SSD for your Plex Data folder only.
-3. Place start videos in `<plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Resources\StartVideos`
+ℹ️ Note that valid games/roms found will have a short video generated. This video will be placed inside the `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.retroarcher.retroarcher` directory.  
+
+ℹ️ If your start videos are 1080p and 20 seconds in length, they will take approximately 5-6GB per 1000 files.  
+
+ℹ️ The length of the video can be adjusted in the plug-in settings within Plex. 20 seconds is enough in my testing for Android clients version 10 and below. If your setup includes Android 11+ or Windows clients a longer amount may be desired. Moonlight-qt may take a while to launch if it is searching for gamepads, see [Issue #522](https://github.com/moonlight-stream/moonlight-qt/issues/522).  
+
+⚠️ Note that Plex will start collecting meta-data once the videos are added. The metadata collected can take up a lot of space. Most users will have large rom collections, much larger than a standard movie library. Therefore consider that the metadata folder will grow tremendously. It is recommended to use a separate large SSD for your Plex Data folder only.  
+
+1. Place start videos in `<plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Resources\StartVideos`
     - Games
       - Can contain game specific start videos
 	  - There should be a folder named the same as the platform name (Nintendo 64 for example)
@@ -21,10 +24,10 @@
 	  - Video file name is not important
 	  - There can be multiple videos in this directory. The script will choose a random one if multiple are found.
 	- **Note**: Only one video is currently provided with the plugin. There is a [repository](https://github.com/RetroArcher/RetroArcher.start-videos) dedicated to creating and generating these videos, but need help with theme music and artwork creation.
-4. Verify that your rom directory is set in the Plex agent settings.
+2. Verify that your rom directory is set in the Plex agent settings.
     - Roms need to be contained within system folders inside the directory you specified.
     - The folder naming convention is forgiving, allowing you to use your folder structure from RetroPie, Batocera, Recalbox, LaunchBox. If a folder isn't being scanned, contact us and let us know.
-5. Ensure python is installed (3.8 or newer)
+3. Run the following commands in command prompt/terminal (these will execute scripts within python)
     - Windows CMD (correct the directory as required)
       ```batch
       cd /d <plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Code\retroarcher
