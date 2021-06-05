@@ -9,8 +9,8 @@
 | ------------- | ------------------ | ------------------- | ------------------ |
 | Open source   | ❌                 | ✔️                 | ✔️                 |
 | CPU Encoding  | ❌                 | ✔️                 | ✔️                 |
-| AMD GPUs      | ❌                 | ✔️                 | ✔️ (Windows only)  |
-| Nvidia GPUs   | ✔️                 | ✔️                 | ✔️ (Windows only)  |
+| AMD GPUs      | ❌                 | ✔️                 | ✔️                 |
+| Nvidia GPUs   | ✔️                 | ✔️                 | ✔️                 |
 | Windows       | ✔️                 | ✔️                 | ✔️                 |
 | Linux         | ❌                 | ❌                 | ✔️                 |
 | Mac           | ❌                 | ❌                 | ❌                 |
