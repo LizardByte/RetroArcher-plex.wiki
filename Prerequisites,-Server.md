@@ -14,7 +14,7 @@
 | Windows       | ✔️                 | ✔️                 | ✔️                 |
 | Linux         | ❌                 | ❌                 | ✔️                 |
 | Mac           | ❌                 | ❌                 | ❌                 |
-| Configuring   | Easy               | Normal              | Hard               |
+| Configuring   | Easy               | Normal              | Normal             |
 | Easy Pair     | ❌                 | ❌                 | ✔️                 |
 | Tested        | ✔️                 | ❌                 | ❌                 |
 | System Requirements | [System Requirements](https://www.nvidia.com/en-us/geforce/geforce-experience/system-requirements) |  | Preferred [NVENC](https://developer.nvidia.com/video-encode-and-decode-gpu-support-matrix-new) or AMDVCE |
