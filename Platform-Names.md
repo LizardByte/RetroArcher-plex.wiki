@@ -1,6 +1,9 @@
-## Under construction
+## Platforms Names
+Platform names are used throughout RetroArcher and are a critical aspect of the code. Platform names will appear in the metadata, folder structure, and in the future be used to auto generate platform specific libraries (for users who would like separated libraries).
 
-| RetroArcher                            | _Launchbox*_| _RetroPie*_ | _Recalbox*_ | _Batocera*_ |
+It is extremely important that your ROM folder has properly named platforms. The table below has the preferred platform name under the `RetroArcher` column. Common platform folder names from other front ends should be accepted as well. Some of the platform folder names from other front ends may not be working currently. If you find one that is not working as expected, please submit a [Bug Report](https://github.com/RetroArcher/RetroArcher.bundle/issues/new?assignees=&labels=&template=bug-report.md&title=) so we can fix it.
+
+| RetroArcher                            | _Launchbox_<sup>1</sup> | _RetroPie_<sup>1</sup> | _Recalbox_<sup>1</sup> | _Batocera_<sup>1</sup> |
 | -----------                            | ----------- | ----------- | ----------- | ----------- |
 | 3DO Interactive Multiplayer            | ----------- | ----------- | ----------- | ----------- |
 | Amstrad CPC                            | ----------- | ----------- | ----------- | ----------- |
@@ -101,4 +104,11 @@
 | WonderSwan                             | ----------- | ----------- | ----------- | ----------- |
 | WonderSwan Color                       | ----------- | ----------- | ----------- | ----------- |
 
-*Reference Only
+## ROMs
+The ROMs should be placed within the platform folder. Generally speaking the files accepted by all the Retroarch cores of a specific system will be scanned by RetroArcher. One exception is `.bin` files for most platforms. These are typically ignored my RetroArcher in favor of `.cue` files.
+
+## Platform specific folder structure
+Some systems may have unique requirements. Refer to the following list.
+* [[RPCS3|Configure-RPCS3#game-folder-structure)]]
+
+<sup>1</sup> Reference Only
