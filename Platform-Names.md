@@ -3,7 +3,7 @@ Platform names are used throughout RetroArcher and are a critical aspect of the 
 
 It is extremely important that your ROM folder has properly named platforms. The table below has the preferred platform name under the `RetroArcher` column. Common platform folder names from other front ends should be accepted as well. Some of the platform folder names from other front ends may not be working currently. If you find one that is not working as expected, please submit a [Bug Report](https://github.com/RetroArcher/RetroArcher.bundle/issues/new?assignees=&labels=&template=bug-report.md&title=) so we can fix it.
 
-| RetroArcher                            | _Launchbox_<sup>1</sup> | _RetroPie_<sup>1</sup> | _Recalbox_<sup>1</sup> | _Batocera_<sup>1</sup> |
+| RetroArcher                            | _Launchbox_<sup>[1](#1)</sup> | _RetroPie_<sup>[1](#1)</sup> | _Recalbox_<sup>[1](#1)</sup> | _Batocera_<sup>[1](#1)</sup> |
 | -----------                            | ----------- | ----------- | ----------- | ----------- |
 | 3DO Interactive Multiplayer            | ----------- | ----------- | ----------- | ----------- |
 | Amstrad CPC                            | ----------- | ----------- | ----------- | ----------- |
@@ -111,4 +111,5 @@ The ROMs should be placed within the platform folder. Generally speaking the fil
 Some systems may have unique requirements. Refer to the following list.
 * [[RPCS3|Configure-RPCS3#game-folder-structure)]]
 
-<sup>1</sup> Reference Only
+### Footnotes
+<a name="1">1</a>: Reference Only
