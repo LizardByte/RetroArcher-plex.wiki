@@ -3,6 +3,10 @@ Platform names are used throughout RetroArcher and are a critical aspect of the 
 
 It is extremely important that your ROM folder has properly named platforms. The table below has the preferred platform name under the `RetroArcher` column. Common platform folder names from other front ends should be accepted as well. Some of the platform folder names from other front ends may not be working currently. If you find one that is not working as expected, please submit a [Bug Report](https://github.com/RetroArcher/RetroArcher.bundle/issues/new?assignees=&labels=&template=bug-report.md&title=) so we can fix it.
 
+⚠️ Your ROM directory can exist anywhere, on any drive, except inside the Plex data directory. Do NOT place your roms inside `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.retroarcher.retroarcher\media` or anywhere remotely close to this.
+
+ℹ️ You can safely move your folder without the need to re-scan assuming the rest of the folder structure remains the same. This means you can move your ROM folder from `L:\Games\roms` to `G:\RetroArcher\games`, as an example, and everything with continue to work.
+
 | RetroArcher                            | _Launchbox_<sup>[1](#1)</sup> | _RetroPie_<sup>[1](#1)</sup> | _Recalbox_<sup>[1](#1)</sup> | _Batocera_<sup>[1](#1)</sup> |
 | -----------                            | ----------- | ----------- | ----------- | ----------- |
 | 3DO Interactive Multiplayer            | ----------- | ----------- | ----------- | ----------- |
