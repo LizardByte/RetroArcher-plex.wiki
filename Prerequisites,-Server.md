@@ -17,4 +17,4 @@
 | Configuring   | Easy               | Normal              | Normal             |
 | Easy Pair     | ❌                 | ❌                 | ✔️                 |
 | Tested        | ✔️                 | ❌                 | ❌                 |
-| System Requirements | [System Requirements](https://www.nvidia.com/en-us/geforce/geforce-experience/system-requirements) |  | Preferred [NVENC](https://developer.nvidia.com/video-encode-and-decode-gpu-support-matrix-new) or AMDVCE |
+| System Requirements | [System Requirements](https://www.nvidia.com/en-us/geforce/geforce-experience/system-requirements) | | Preferred [NVENC](https://developer.nvidia.com/video-encode-and-decode-gpu-support-matrix-new) or [VCE](https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units#Features_Overview) |
