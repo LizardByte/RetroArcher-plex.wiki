@@ -17,3 +17,4 @@
 | Configuring   | Easy               | Normal              | Hard               |
 | Easy Pair     | ❌                 | ❌                 | ✔️                 |
 | Tested        | ✔️                 | ❌                 | ❌                 |
+| System Requirements | [System Requirements](https://www.nvidia.com/en-us/geforce/geforce-experience/system-requirements) |  |  |
