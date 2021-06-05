@@ -5,6 +5,8 @@
 
 ℹ️ The length of the video can be adjusted in the plug-in settings within Plex. 20 seconds is enough in my testing for Android clients version 10 and below. If your setup includes Android 11+ or Windows clients a longer amount may be desired. Moonlight-qt may take a while to launch if it is searching for gamepads, see [Issue #522](https://github.com/moonlight-stream/moonlight-qt/issues/522).  
 
+⚠️ If you move your ROMs after you have already scanned, the entire folder structure must remain exactly the same. Do not move a game from `gamecube` subfolder to `Nintendo Gamecube` subfolder and expect everything to work.
+
 ⚠️ Note that Plex will start collecting meta-data once the videos are added. The metadata collected can take up a lot of space. Most users will have large rom collections, much larger than a standard movie library. Therefore consider that the metadata folder will grow tremendously. It is recommended to use a separate large SSD for your Plex Data folder only.  
 
 1. Place start videos in `<plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Resources\StartVideos`
