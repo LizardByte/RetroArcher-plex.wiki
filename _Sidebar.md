@@ -28,6 +28,6 @@
     - RPCS3
       - [[Configure RPCS3|Configure RPCS3]]
 - Requesting Support
-  - [[Support Home|Support 000]]
+  - [[Support Home|Support Home]]
 - Other
   - [[Usage Considerations|Usage Considerations]]
