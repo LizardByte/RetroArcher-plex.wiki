@@ -5,9 +5,9 @@
   - Language: English (no other languages tested and probably won't work yet)
 - Add folder
   - Single library (preferred):
-    - `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.retroarcher.retroarcher\media`
+    - `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.retroarcher.retroarcher\media\Games`
   - Library per platform:
-    - `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.retroarcher.retroarcher\media\<platform name>`
+    - `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.retroarcher.retroarcher\media\Games\<platform name>`
 - Advanced
   - Scanner: Plex Movie Scanner
   - Agent: RetroArcher
