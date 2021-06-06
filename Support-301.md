@@ -8,7 +8,7 @@
  - [ ] Tautulli Notification Agent is configured
 
 ### Related pages:
- - [[Prerequisites - Client|Prerequisites, Client]]
+ - [[Prerequisites - Client|Prerequisites, Client#Android]]
 
 ***
 ### If you were able to answer yes to all of the above options, complete the following information and send it to our team. Use [Gists](https://gist.github.com).
