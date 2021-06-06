@@ -5,6 +5,7 @@
   - Wifi debugging
   - Wifi adb debugging
  - [ ] Client is on the same local network as the server
+ - [ ] Tautulli Notification Agent is configured
 
 ### Related pages:
  - [[Prerequisites - Client|Prerequisites, Client]]
