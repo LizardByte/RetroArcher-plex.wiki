@@ -1,7 +1,6 @@
 * Supported client devices
   * Android (includes Amazon Fire)
     * Devices that support wireless debugging
-    * Rooter devices
   * Windows clients
 
 
