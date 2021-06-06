@@ -12,9 +12,9 @@
 - [[Configure Tautulli|Configure Tautulli]]
 - [[Configure Game Streaming|Configure Game Streaming]]
 - [[Configure RetroArcher|Configure RetroArcher]]
-- [[Configure Game Library|Configure Game Library]]
 - [[Rom Folder Structure|Platform Names]]
 - [[Scanning Games and Roms|Scanning Games and Roms]]
+- [[Configure Game Library|Configure Game Library]]
 ### Client Setup
 - [[Configure Clients|Configure Clients]]
 ### Usage Guides
