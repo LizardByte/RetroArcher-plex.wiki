@@ -27,3 +27,5 @@
    - App [e.g. Moonlight-QT]: 
    - App Version [e.g. 3.0.0 (Gear icon)]: 
    - Connection [e.g. Wireless 2.4 GHz, Wireless 5 GHz, Ethernet 1GB/s]: 
+ - **Logs:**
+   - [[Tautulli|Support 903]]
