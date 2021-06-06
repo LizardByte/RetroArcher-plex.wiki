@@ -26,6 +26,8 @@
    - App [e.g. Moonlight]: 
    - App Version [e.g. 9.8.1 (Apps Drawer... Apps/Games/Information]: 
    - Connection [e.g. Wireless 2.4 GHz, Wireless 5 GHz, Ethernet 1GB/s]: 
+ - **Logs:**
+   - [[Tautulli|Support 903]]
 
 
 ***
