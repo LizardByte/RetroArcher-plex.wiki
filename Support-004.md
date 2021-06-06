@@ -8,7 +8,7 @@
  - [ ] Client is on the same local network as the server
 
 ### Related pages:
- - [[Prerequisites - Client|Prerequisites, Client]]
+ - [[Prerequisites - Client|Prerequisites, Client#Windows]]
 
 ***
 ### If you were able to answer yes to all of the above options, complete the following information and send it to our team. Use [Gists](https://gist.github.com).
