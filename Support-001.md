@@ -16,6 +16,7 @@
  - [ ] Are your ROMs individual folders that match the documentation for [[platform folders|Platform Names]]?
 
 ### If you were able to answer yes to all of the above options, complete the following information and send it to our team. Use [Gists](https://gist.github.com).
+ - **Support Code:** 001 [don't change this]
  - RetroAcher version: 
  - Python version: 
  - encoder selected: 
