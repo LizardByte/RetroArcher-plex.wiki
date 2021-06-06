@@ -27,5 +27,7 @@
       - [[Game pads|Game pads]]
     - RPCS3
       - [[Configure RPCS3|Configure RPCS3]]
+- Requesting Support
+  - [[Support Home|Support 000]]
 - Other
   - [[Usage Considerations|Usage Considerations]]
