@@ -21,3 +21,5 @@
  - Python version: 
  - encoder selected: 
  - command prompt output after `py -3 retroarcher.py --scan`
+ - **Logs:**
+   - [[Scanner|Support 901]]
