@@ -13,7 +13,7 @@
    | mpeg2_qsv         | [Intel Quick Sync](https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video) |
    | mpeg2video        | [MPEG-2](https://en.wikipedia.org/wiki/MPEG-2) |
  - [ ] Did you scan your games using `py -3 retroarcher.py --scan`?
- - [ ] Are your ROMs individual folders that match the documentation for [[platform folders|Platform Names]]?
+ - [ ] Are your ROMs in platform folders that match the documentation for [[platform folders|Platform Names]]?
 
 ### If you were able to answer yes to all of the above options, complete the following information and send it to our team. Use [Gists](https://gist.github.com).
  - **Support Code:** 001 [don't change this]
