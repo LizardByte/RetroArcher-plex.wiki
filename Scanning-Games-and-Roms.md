@@ -7,8 +7,18 @@
 
 ⚠️ If you move your ROMs after you have already scanned, the entire folder structure must remain exactly the same. Do not move a game from `gamecube` subfolder to `Nintendo Gamecube` subfolder and expect everything to work.
 
-⚠️ Note that Plex will start collecting meta-data once the videos are added. The metadata collected can take up a lot of space. Most users will have large rom collections, much larger than a standard movie library. Therefore consider that the metadata folder will grow tremendously. It is recommended to use a separate large SSD for your Plex Data folder only.  
+⚠️ Note that Plex will start collecting meta-data once the videos are added. The metadata collected can take up a lot of space. Most users will have large rom collections, much larger than a standard movie library. Therefore consider that the metadata folder will grow tremendously. It is recommended to use a separate large SSD for your Plex Data folder only.
 
+⚠️ Verify the encoder selected in the agent settings is compatible with your hardware.
+   | Encoder           | Comments |
+   | ----------------- | -------- |
+   | h264_nvenc        | [Nvidia Encoder](https://en.wikipedia.org/wiki/Nvidia_NVENC) |
+   | h264_qsv          | [Intel Quick Sync](https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video) |
+   | h264_videotoolbox | Mac |
+   | libx264           | CPU Encoding |
+   | mpeg2_qsv         | [Intel Quick Sync](https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video) |
+   | mpeg2video        | [MPEG-2](https://en.wikipedia.org/wiki/MPEG-2) |
+***
 1. Place start videos in `<plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Resources\StartVideos`
     - Games
       - Can contain game specific start videos
