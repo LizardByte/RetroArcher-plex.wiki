@@ -46,8 +46,8 @@
 	{
 	"Plex Username Here" : {
 	  "win" : {
-	    "u" : "Windows username here",
-	    "p" : "Windows password here"
+	    "u" : "Windows client username here",
+	    "p" : "Windows client password here"
 	    },
 	  "linux" : {
 	    "u" : "",
