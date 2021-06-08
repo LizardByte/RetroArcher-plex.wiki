@@ -1,8 +1,8 @@
 ## Prerequisites for client:
 
 ### Android
-- [Moonlight](https://github.com/moonlight-stream/moonlight-android)
-- Enable developer mode
+- [Moonlight](https://github.com/moonlight-stream/moonlight-android) (Required)
+- Enable developer mode (Required)
   - TV-(https://developer.android.com/training/tv/start/start#run-on-a-real-device) Skip Step 1
   - Phone/Tablet-(https://developer.android.com/studio/debug/dev-options#enable)
   - Go to developer settings, enable wireless debugging
