@@ -61,6 +61,6 @@
 	}
 	```
     - Change "Plex Username Here" to your plex username (leave the quotation marks)
-    - Change "Windows username here" to your windows client username, not the windows server username (leave the quotation marks)
-    - Change "Windows password here" to your windows client password, not the windows server password (leave the quotation marks)
+    - Change "Windows client username here" to your windows client username, not the windows server username (leave the quotation marks)
+    - Change "Windows client password here" to your windows client password, not the windows server password (leave the quotation marks)
     - ℹ️ Only one windows credential set is allowed per Plex username. This will likely be improved later on, but for now it is a limitation.
