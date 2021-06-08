@@ -38,6 +38,7 @@
         ```batch
         netsh advfirewall firewall set rule group="Remote Scheduled Tasks Management" new enable=Yes
         ```
+    - ⚠️ DO NOT install this on the server... this is meant to be on a separate computer.
   - On the server:
     - Open this directory `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.retroarcher.retroarcher\database`
     - Create a file named `secrets.json` if it doesn't exist. The content of the file is below. This process will be improved later (Issue #54)
