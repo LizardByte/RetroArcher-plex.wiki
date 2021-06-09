@@ -30,5 +30,7 @@
     - [[Configure RPCS3|Configure RPCS3]]
 ### Requesting Support
 - [[Support Home|Support Home]]
+- [[Log Files|Log Files]]
 ### Other
 - [[Usage Considerations|Usage Considerations]]
+
