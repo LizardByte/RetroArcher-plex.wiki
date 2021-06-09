@@ -30,14 +30,8 @@
 	 
 ### Windows
 ℹ️ Currently requires Windows as server
-  - One of these 2:
+  - On the client:
     - [RetroArcher.client.windows](https://github.com/ReenigneArcher/RetroArcher.client.windows)
-    - [Moonlight-qt](https://github.com/moonlight-stream/moonlight-qt/releases)
-      - Install to default location
-      - Run this from command prompt as admin:
-        ```batch
-        netsh advfirewall firewall set rule group="Remote Scheduled Tasks Management" new enable=Yes
-        ```
     - ⚠️ DO NOT install this on the server... this is meant to be on a separate computer.
   - On the server:
     - Open this directory `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.retroarcher.retroarcher\database`
