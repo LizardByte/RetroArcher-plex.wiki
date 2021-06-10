@@ -26,6 +26,8 @@
     - [[Configure RetroArch|Configure RetroArch]]
     - [[Default Cores|Default Cores]]
     - [[Game pads|Game pads]]
+  - CEMU (Coming soon)
+    - [[Configure CEMU|Configure CEMU]]
   - RPCS3
     - [[Configure RPCS3|Configure RPCS3]]
 ### Requesting Support
