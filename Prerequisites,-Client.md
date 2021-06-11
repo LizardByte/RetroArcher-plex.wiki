@@ -10,8 +10,7 @@
     | Device                          | Setting Name        | Notes |
     | ------------------------------- | ------------------- | ----- |
     | Google Chromecast w/ Android TV | USB debugging       | |
-    | Google Pixel 2                  | Wireless debugging  | |
-    | Google Pixel 3                  | Wireless debugging  | |
+    | Google Pixel                    | Wireless debugging  | |
     | Nvidia Shield TV                | Network debugging   | |
     | Sony Bravia TV (w/ Android TV)  | ADB debugging       | |
     | _Help contribute to this list_  | --- | [Discord](https://discord.gg/d6MpcrbYQs) |
