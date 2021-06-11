@@ -7,6 +7,14 @@
   - Phone/Tablet-(https://developer.android.com/studio/debug/dev-options#enable)
   - Go to developer settings, enable wireless debugging
   - Select and enable `Wireless debugging`, `Wireless adb debugging`, `Network debugging` or whatever your device seems to call it
+    | Device                          | Setting Name        | Notes |
+    | ------------------------------- | ------------------- | ----- |
+    | Google Chromecast w/ Android TV | USB debugging       | |
+    | Google Pixel 2                  | Wireless debugging  | |
+    | Google Pixel 3                  | Wireless debugging  | |
+    | Nvidia Shield TV                | Network debugging   | |
+    | Sony Bravia TV (w/ Android TV)  | ADB debugging       | |
+    | _Help contribute to this list_  | --- | [Discord](https://discord.gg/d6MpcrbYQs) |
   - For Android 11 and newer devices, complete [[Android 11+ Pairing|Android 11+ Pairing]]
     
 - [MacroDroid](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid) (Recommended for Android 11 devices and Mobile Devices)
