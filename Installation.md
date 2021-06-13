@@ -1,9 +1,10 @@
 ## Automated Installation:
-1. Download and execute the appropriate installation script included with the latest [release](https://github.com/RetroArcher/RetroArcher.bundle/releases) or from [RetroArcher.server.installer](https://github.com/RetroArcher/RetroArcher.server.installer).
+1. Download `setup.zip` and extract. Execute `setup.exe`. `setup.zip` is included with the latest [release](https://github.com/RetroArcher/RetroArcher.bundle/releases).
     - This method will install or update the RetroArcher.bundle folder in your Plex plug-ins folder. It will keep up to 1 backup.
-    - The script will check if Python is installed. If it is not installed it will give you an opportunity to install it.
-    - The script will check if Tautulli is installed. If it is not found it will give you an opportunity to install it.
+    - The script will copy any custom start videos from the old plug-in directory.
 2. Restart Plex Media Server
+3. [[Install Python|Install Python]]
+4. Install Tautulli
 
 ## Manual Installation:
 Not recommended, but possible if you know what you are doing.
