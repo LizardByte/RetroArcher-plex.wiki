@@ -35,4 +35,5 @@
 - [[Log Files|Log Files]]
 ### Other
 - [[Usage Considerations|Usage Considerations]]
+- [[Contributing|Contributing]]
 
