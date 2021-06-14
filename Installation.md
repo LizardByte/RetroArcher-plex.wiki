@@ -11,7 +11,7 @@ Not recommended, but possible if you know what you are doing.
 
 1. [[Install Python|Install Python]]
 2. Install Tautulli
-3. Download the [zipped bundle](https://github.com/ReenigneArcher/RetroArcher.bundle/archive/main.zip) from github
+3. Download the latest source code [bundle](https://github.com/RetroArcher/RetroArcher.bundle/releases/latest) from github
 4. Extract it
 5. Rename it to **RetroArcher.bundle**
 6. Find the [Plex Media Server data directory](https://support.plex.tv/hc/en-us/articles/202915258-Where-is-the-Plex-Media-Server-data-directory-located)
