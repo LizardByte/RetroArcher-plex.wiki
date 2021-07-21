@@ -14,6 +14,8 @@
     | Nvidia Shield TV                | Network debugging   | |
     | Sony Bravia TV (w/ Android TV)  | ADB debugging       | |
     | _Help contribute to this list_  | --- | [Discord](https://discord.gg/d6MpcrbYQs) |
+
+    No wireless debugging (or equivalent) option? Try this [website](https://jolanrensen.github.io/WebADB-tcpip/). Website is not affiliated with RetroArcher and is untested by RetroArcher team. Use at your own risk.
   - For Android 11 and newer devices, complete [[Android 11+ Pairing|Android 11+ Pairing]]
     
 - [MacroDroid](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid) (Recommended for Android 11 devices and Mobile Devices)
