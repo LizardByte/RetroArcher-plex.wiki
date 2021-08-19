@@ -1,10 +1,10 @@
 ### Prerequisites for server:
-| Prerequisite                                                  | Install Script can install |
-| ------------------------------------------------------------- | -------------------------- |
-| [Tautulli](https://tautulli.com/)                             | ✔️                        |
-| [Python](https://www.python.org/)                             | ✔️                        |
-| [Game Streaming Host Software](#game-streaming-host-software) | ❌                        |
-| [Emulators](#emulators)                                       | ❌                        |
+| Prerequisite                                                  |
+| ------------------------------------------------------------- |
+| [Tautulli](https://tautulli.com/)                             |
+| [Python](https://www.python.org/)                             |
+| [Game Streaming Host Software](#game-streaming-host-software) |
+| [Emulators](#emulators)                                       |
 
 
 ### Game Streaming Host Software
