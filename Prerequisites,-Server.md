@@ -27,4 +27,5 @@
 | Emulator                                | Platforms          |
 | --------------------------------------- | ------------------ |
 | [RetroArch](https://www.retroarch.com/) | multiple           |
+| [Cemu](https://cemu.info/)              | Nintendo WiiU      |
 | [RPCS3](https://rpcs3.net/)             | Sony PlayStation 3 |
