@@ -2,7 +2,7 @@
 How to get your retroarcher.py log to send to support
 
 * Logs are located in your home directory and will vary slightly depending on the server operating system.
-  * Windows: `%home%\RetroArcher\retroarcher.log`
+  * Windows: `%userprofile%\RetroArcher\retroarcher.log`
   * Linux: `~\RetroArcher\RetroArcher.log`
 * Open your log file in a text editor. Copy and paste the contents to https://gist.github.com/ and submit.
 * Send the url for the gist to support
