@@ -7,6 +7,8 @@ It is extremely important that your ROM folder has properly named platforms. The
 
 ℹ️ You can safely move your folder without the need to re-scan assuming the rest of the folder structure remains the same. This means you can move your ROM folder from `L:\Games\roms` to `G:\RetroArcher\games`, as an example, and everything with continue to work.
 
+⚠️ Do not set rom directory to a specific platform, such as `L:\Games\roms\Sony PlayStation 2`... RetroArcher will not detect any games if you do this.
+
 | RetroArcher                            | _Launchbox_<sup>[1](#1)</sup> | _RetroPie_<sup>[1](#1)</sup> | _Recalbox_<sup>[1](#1)</sup> | _Batocera_<sup>[1](#1)</sup> |
 | -----------                            | ----------- | ----------- | ----------- | ----------- |
 | 3DO Interactive Multiplayer            | ----------- | ----------- | ----------- | ----------- |
