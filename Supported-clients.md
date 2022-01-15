@@ -1,8 +1,8 @@
 * Supported client devices
   * Android (includes Amazon Fire)
     * Devices that support wireless debugging
-  * Xbox One/One X and Series S/X
   * Windows clients
+  * Xbox One/One X and Series S/X
 
 
 * Supported client apps
