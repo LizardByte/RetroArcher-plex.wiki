@@ -1,6 +1,7 @@
 * Supported client devices
   * Android (includes Amazon Fire)
     * Devices that support wireless debugging
+  * Xbox One/One X and Series S/X
   * Windows clients
 
 
@@ -8,11 +9,11 @@
   * Official Plex app
   * Web app
   * [Kodi](https://kodi.tv/) with [Plex for Kodi](https://kodi.wiki/view/Add-on:Plex) add-on
+    * Not support on Xbox One/One X or Series S/X
 
 
 ***
 * Hoping to support these clients in the future
-  * Xbox One/Series
   * Linux
   * Mac
   * iOS
