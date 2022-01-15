@@ -67,3 +67,19 @@
     - Change "Windows client username here" to your windows client username, not the windows server username (leave the quotation marks)
     - Change "Windows client password here" to your windows client password, not the windows server password (leave the quotation marks)
     - ℹ️ Only one windows credential set is allowed per Plex username. This will likely be improved later on, but for now it is a limitation.
+
+### Xbox
+❗ Moonlight UWP is considered Alpha. There are several [known issues](https://github.com/TheElixZammuto/moonlight-xbox/issues) being worked through. Please be patient.  
+ℹ️ You must use the retail version of Moonlight UWP in order for RetroArcher to function with Plex.  
+⚠️ Plex for Kodi UWP on Xbox is broken, you must use the official Plex App.  
+- From your RetroArcher server, authorize your Microsoft account.
+    ```batch
+    cd /d <plex data folder location>\Plex Media Server\Plug-ins\RetroArcher.bundle\Contents\Code\retroarcher
+    py -3 retroarcher.py --xbox_auth
+    ```
+- Enable remote services on your Xbox console(s)
+- Install [Moonlight UWP](https://www.microsoft.com/store/apps/9MW1BS08ZBTH)
+- Within Moonlight:
+  - Add and pair your RetroArcher server as a host
+  - Set your RetroArcher server to autostart
+  - Set your default RetroArcher app to autostart when the host is started
