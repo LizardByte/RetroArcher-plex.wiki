@@ -1,27 +1,19 @@
-## Automated Installation:
-1. Download `setup.zip` and extract. Execute `setup.exe`. `setup.zip` is included with the latest [release](https://github.com/RetroArcher/RetroArcher.bundle/releases).
-    - This method will install or update the RetroArcher.bundle folder in your Plex plug-ins folder. It will keep up to 1 backup.
-    - The script will copy any custom start videos from the old plug-in directory.
-2. Restart Plex Media Server
-3. [[Install Python|Install Python]]
-4. Install Tautulli
-
-## Manual Installation:
-Not recommended, but possible if you know what you are doing.
-
+# Installation
+## General
 1. [[Install Python|Install Python]]
 2. Install Tautulli
-3. Download the latest [source code](https://github.com/RetroArcher/RetroArcher.bundle/releases/latest) from github
-4. Extract it
-5. Rename it to **RetroArcher.bundle**
-6. Find the [Plex Media Server data directory](https://support.plex.tv/hc/en-us/articles/202915258-Where-is-the-Plex-Media-Server-data-directory-located)
-7. Move the RetroArcher.bundle folder to the `Plug-ins` directory
- - **Windows**
-8. Restart plex and test
-9. If necessary change the owner and permissions of the RetroArcher.bundle and
-10. Restart plex again
- - **Ubuntu**
-8. Move to the folder:  `/var/<folder>/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins` where `<folder>` is "lib" or "snap"
-9. Find the group number for user "plex" by command "id plex".
-10. "cd" to folder in step 4 and change ownership of RetroArcher.bundle: "sudo chown plex:{gid} RetroArcher.bundle"
-11. Run "sudo service plexmediaserver restart".
+3. Find the [Plex Media Server Plug-Ins folder](https://support.plex.tv/articles/201106098-how-do-i-find-the-plug-ins-folder/)
+4. Download the latest [RetroArcher.bundle-(os).zip](https://github.com/RetroArcher/RetroArcher.bundle/releases/latest) from github  
+⚠️ Currently only Windows is supported. Other OSes are included in releases for Development purposes only. PRs are welcome to get these to a working state.  
+5. Stop Plex Media Server and delete the old RetroArcher.bundle from the Plug-Ins folder
+6. Extract RetroArcher.bundle from the downloaded zip to the Plug-Ins folder
+## Windows
+7. Restart Plex and test
+8. If necessary change the owner and permissions of the RetroArcher.bundle and
+9. Restart Plex again
+## Linux
+7. Find the group number for user "plex" by command "id plex".
+8. `cd` to the Plug-Ins folder and change ownership of RetroArcher.bundle: `sudo chown plex:{gid} RetroArcher.bundle`
+9. Run `sudo service plexmediaserver restart`.
+
+❗ You can no longer install from source as the dependencies are not included any longer.
