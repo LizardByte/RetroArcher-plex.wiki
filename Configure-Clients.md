@@ -1,4 +1,5 @@
 ### Moonlight clients
+ℹ️ Clients must be on the same local network as your Plex Media Server. RetroArcher cannot control clients over the internet.
 - Each new moonlight client needs to be paired to the server.
 - Start a stream from the moonlight client and it will ask you to enter the pairing code on the server.
 - For GeForce Experience and Open-Stream you need to enter the pin on the server itself.
