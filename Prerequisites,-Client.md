@@ -39,9 +39,14 @@
 	 
 ### Windows
 ℹ️ Currently requires Windows as server
-  - On the client:
-    - [RetroArcher.client.windows](https://github.com/ReenigneArcher/RetroArcher.client.windows)
-    - ⚠️ DO NOT install this on the server... this is meant to be on a separate computer.
+  - On the client:  
+    ⚠️ DO NOT perform these steps on the server... this is meant to be on a separate computer (client).
+    - Run this in command prompt as administrator.
+        ```batch
+        netsh advfirewall firewall set rule group="Remote Scheduled Tasks Management" new enable=Yes
+        ```
+    - Install the latest version of [Moonlight PC](https://github.com/moonlight-stream/moonlight-qt/releases/latest).  
+      ❗ Be sure to install to the default directory.
   - On the server:
     - Open this directory `<plex data folder location>\Plex Media Server\Plug-in Support\Data\com.github.agents.retroarcher.retroarcher\database`
     - Create a file named `secrets.json` if it doesn't exist. The content of the file is below. This process will be improved later (Issue #54)
