@@ -1,5 +1,5 @@
 ### Game Stream Server Desktop
-1. Install Latest GeForce Experience, Open-Stream, or Sunshine
+1. Install Latest GeForce Experience or Sunshine
 2. If using GeForce Experience:
     - Log-in
     - Under Settings/Shield enable GAMESTREAM (note: a monitor must be connected to the Nvidia GPU)
